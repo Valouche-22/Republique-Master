@@ -7355,10 +7355,6 @@ export default function App() {
     return progress;
   }, [allProgress, progress, examConfig, tab]);
 
-  if (showSong) {
-    return <SongPlayer onClose={() => setShowSong(false)} />;
-  }
-
   return (
     <div className="min-h-screen bg-[#FAF9F6] text-[#1C1917] font-sans selection:bg-indigo-100 selection:text-indigo-900">
       {activeStepId !== null ? (
