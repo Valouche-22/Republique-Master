@@ -7529,10 +7529,10 @@ export default function App() {
                     </h1>
                     <p className="text-xs sm:text-sm text-stone-500 mt-1">
                       {topic === 'natures'
-                        ? '9 notions, démarche réflexive, carnet de croquis et Land Art — environ 20 minutes.'
+                        ? 'Réussite de tous, leviers de différenciation, profils et situations de classe.'
                         : topic === 'phrases'
-                        ? 'Périodes, domaines, courants, œuvres et vocabulaire — environ 20 minutes.'
-                        : 'Définitions, 7 époques, œuvres, voix et opéra — environ 20 minutes.'}
+                        ? 'Loi de 1905, charte de la laïcité, neutralité et cas pratiques.'
+                        : 'Symboles, devise, démocratie, République indivisible et sociale.'}
                     </p>
                   </div>
                   <div className="flex items-center justify-between text-sm text-stone-500">
@@ -8638,7 +8638,7 @@ function SheetsView({ topic }) {
               </div>
               <div className="text-xs text-stone-500 mt-0.5">
                 {topic === 'natures'
-                  ? '9 notions, démarche réflexive, Land Art, légende d\'œuvre, Eva Jospin, Paolo Uccello...'
+                  ? 'Différenciation, laïcité, symboles, devise, démocratie, école...'
                   : topic === 'phrases'
                   ? 'périodes, domaines, courants, œuvres, artistes, contexte, vocabulaire...'
                   : 'thème, timbre, intervalle, tessiture, 7 époques, Saint-Saëns, Mozart, opéra...'}
