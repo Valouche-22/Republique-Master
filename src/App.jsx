@@ -94,6 +94,13 @@ import {
 // laïcité, symboles, démocratie, indivisible et sociale, République à l'École,
 // point d'actualité du 23 novembre 2026. Pas d'histoire de l'éducation.
 // ============================================================================
+// RépubliqueMaître — Données Bloc 3 (différenciation, laïcité, valeurs)
+// Mêmes schémas que GrammaMaître/LexiMaître/ArtsMaître. Parcours longs,
+// cartes courtes, pour l'évaluation du mardi 15 décembre 2026.
+// Contenu fidèle aux cours ISFEC Bretagne : différenciation (tout le semestre),
+// laïcité, symboles, démocratie, indivisible et sociale, République à l'École,
+// point d'actualité du 23 novembre 2026. Pas d'histoire de l'éducation.
+// ============================================================================
 
 const NATURES_SHEETS = [
   {
@@ -440,8 +447,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 1",
-        "title": "Rompre avec l'indifférence aux différences",
-        "body": "• Perrenoud : « Différencier, c'est rompre avec l'indifférence aux différences. »\n• Refus du dogme de la leçon collective identique pour tous.\n• Des moyens variés pour que des élèves différents atteignent des objectifs communs.",
+        "title": "Différencier : objectifs communs, chemins différents",
+        "body": "Différencier, ce n'est pas baisser l'objectif : c'est varier les chemins pour que tous les élèves atteignent le même objectif.\n\n1. La définition à citer — Perrenoud : « Différencier, c'est rompre avec l'indifférence aux différences. »\n2. Ce qu'on refuse — le dogme de la leçon collective identique pour tous : même consigne, même support, même rythme imposés à chacun.\n3. Pourquoi — les élèves diffèrent par leurs capacités, leurs rythmes et leurs modes d'apprentissage.\n4. Comment — l'enseignant met en œuvre des moyens et des procédures variés, préparés à partir de l'observation des élèves.\nEx. : l'un manipule des objets pour compter, l'autre passe déjà par un schéma ; la notion visée est la même.\n\nÀ retenir : objectifs communs, chemins différents — jamais un programme au rabais pour certains.",
         "tip": "Objectifs communs, chemins différents."
       },
       {
@@ -554,14 +561,14 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "diff_definition",
         "title": "Ardoise — Définir",
-        "prompt": "Écris de mémoire la définition de la différenciation, comme dans une copie.",
+        "prompt": "Écris de mémoire, en 4 points numérotés, la définition de la différenciation comme dans une copie : 1) la citation de Perrenoud ; 2) ce que la différenciation refuse ; 3) ce que l'enseignant met en œuvre ; 4) pour quels élèves, et vers quel objectif.",
         "checklist": [
-          "Citation de Perrenoud : rompre avec l'indifférence aux différences",
-          "Refus de la leçon collective identique pour tous",
-          "Moyens et procédures variés",
-          "Objectifs communs pour des élèves aux capacités, rythmes et modes différents"
+          "1) Citation de Perrenoud : « rompre avec l'indifférence aux différences »",
+          "2) Refus du dogme de la leçon collective identique pour tous",
+          "3) Des moyens et des procédures d'enseignement variés, préparés à partir de l'observation",
+          "4) Pour des élèves aux capacités, rythmes et modes d'apprentissage différents, vers des objectifs communs"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Enchaîne dans cet ordre : citation → refus → moyens → objectif commun."
       }
     ]
   },
@@ -573,8 +580,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 2",
-        "title": "Sept leviers à combiner",
-        "body": "• Différencier le contenu.\n• Le support et les outils.\n• L'organisation de la classe : modalité de travail et rythme.\n• La passation de consigne, l'étayage, les évaluations et productions.",
+        "title": "Les leviers de la différenciation : 7 leviers à combiner",
+        "body": "On ne prépare pas une activité différente par élève : on combine quelques leviers, choisis selon le blocage observé.\n\n1. Le contenu — moins d'items ou une tâche moins complexe, mais la même notion.\n2. Le support — feuille allégée ou plus aérée, texte plus court, début déjà rempli.\n3. Les outils — référentiel, pictogrammes, matériel de manipulation, table de multiplication à disposition.\n4. L'organisation — seul, en binôme ou en groupe ; rythme adapté : plus de temps, tâche découpée en étapes.\n5. La passation de consigne — orale, écrite, illustrée, ou donnée une par une.\n6. L'étayage — l'aide de l'enseignant pendant l'activité : guider pas à pas, sans faire à la place de l'élève.\n7. Les évaluations et productions — adaptables dans leur forme, objectif gardé.\n\nÀ retenir : contenu, support, outils, organisation, consigne, étayage, évaluation — chaque levier se justifie par un besoin précis.",
         "tip": "Contenu, support, organisation, outils, consigne, étayage, évaluation."
       },
       {
@@ -687,14 +694,14 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "diff_leviers",
         "title": "Ardoise — Les leviers",
-        "prompt": "Écris de mémoire la liste des leviers de différenciation, avec un exemple par levier.",
+        "prompt": "Écris de mémoire les leviers de différenciation, en 4 points numérotés, avec un exemple par levier : 1) contenu, support et outils ; 2) organisation de la classe ; 3) passation de consigne et étayage ; 4) évaluations et productions.",
         "checklist": [
-          "Contenu, support, outils : un exemple chacun",
-          "Organisation : modalité de travail et rythme",
-          "Passation de consigne et étayage",
-          "Évaluations et productions adaptées"
+          "1) Contenu, support, outils : un exemple chacun (ex. moins d'items, texte plus court, table à disposition)",
+          "2) Organisation : modalité de travail (seul, binôme, groupe) et rythme (plus de temps, étapes), avec un exemple",
+          "3) Passation de consigne (une par une, reformulée…) et étayage (guider sans faire à la place), avec un exemple chacun",
+          "4) Évaluations et productions adaptées dans leur forme, objectif commun gardé, avec un exemple"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Récite d'abord la liste des 7 leviers, puis ajoute un exemple concret derrière chacun."
       }
     ]
   },
@@ -706,8 +713,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 3",
-        "title": "Beaucoup d'échecs viennent de la consigne",
-        "body": "• Double consigne : deux actions à enchaîner, risque de surcharge.\n• Effort cognitif : décoder, comprendre et produire en même temps épuise.\n• Leviers : consigne une par une, reformulation, exemple, pictogrammes.",
+        "title": "La consigne : un blocage souvent invisible",
+        "body": "Un élève qui ne démarre pas n'a pas forcément un problème de notion : il n'a peut-être pas compris ce qu'on attendait de lui.\n\n1. La double consigne — deux actions à enchaîner : « souligne le verbe et encadre le sujet », découper puis raconter.\nRetenir les deux actions et leur ordre peut bloquer un élève qui saurait faire chacune séparément.\n2. L'effort cognitif — au CP, décoder les graphèmes mobilise déjà toute l'attention (environ 15 minutes).\nDécoder + comprendre + produire en même temps surcharge et épuise.\n3. Le vocabulaire — un mot inconnu dans la consigne peut tout bloquer.\n4. Les leviers — consignes données une par une ; reformulation (« Qui peut redire ce qu'il faut faire ? ») ; exemple ou modèle montré ; consigne orale, écrite, illustrée par pictogrammes, découpée en étapes.\n\nÀ retenir : devant un échec, vérifier d'abord la consigne avant de conclure sur la notion.",
         "tip": "Vérifier la consigne avant de juger la notion."
       },
       {
@@ -820,14 +827,14 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "diff_consigne",
         "title": "Ardoise — Argument consigne",
-        "prompt": "Écris un court argument : pourquoi un échec peut-il venir de la consigne plutôt que de la notion ?",
+        "prompt": "Écris un court argument en 4 points numérotés : pourquoi un échec peut-il venir de la consigne plutôt que de la notion ? 1) la double consigne ; 2) l'effort cognitif ; 3) les leviers qui rendent la consigne accessible ; 4) ta conclusion pour l'enseignant.",
         "checklist": [
-          "Double consigne et surcharge cognitive",
-          "Effort cognitif : décoder + comprendre + produire",
-          "Leviers : une par une, reformulation, exemple, pictogrammes",
-          "Conclusion : vérifier la consigne avant de conclure sur la notion"
+          "1) Double consigne : deux actions à enchaîner (ex. souligner puis encadrer), risque de surcharge ; un mot de vocabulaire inconnu peut aussi bloquer",
+          "2) Effort cognitif : décoder + comprendre + produire en même temps épuise l'attention (au CP, environ 15 minutes)",
+          "3) Leviers : consigne une par une, reformulation par un élève, exemple ou modèle, pictogrammes, étapes",
+          "4) Conclusion : vérifier la compréhension de la consigne avant de conclure à une difficulté sur la notion"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Pars d'un exemple de double consigne, explique la surcharge, puis donne les leviers."
       }
     ]
   },
@@ -839,8 +846,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 4",
-        "title": "Des élèves, des profils",
-        "body": "• Attention : de 5 à 10 minutes chez les plus jeunes, jusqu'à 25-30 minutes plus tard.\n• Manipuler des objets pour comprendre, puis abstraire.\n• Langage d'évocation, métacognition, automatisation.",
+        "title": "Connaître les profils d'élèves pour cibler l'aide",
+        "body": "Les élèves n'apprennent ni au même rythme, ni de la même façon : connaître leur profil permet de cibler l'aide au bon endroit.\n\n1. L'attention — 5 à 10 minutes chez les plus jeunes, environ 15 à 20 minutes quand la lecture de mots simples s'automatise, 25 à 30 minutes plus tard.\nLevier : découper la tâche en temps courts.\n2. Manipuler, puis abstraire — manipuler des objets pour comprendre (cubes et jetons pour les groupements par 10), puis s'éloigner du concret : schémas, puis sans matériel.\nPriver trop tôt un élève de la manipulation, c'est souvent le priver de l'accès à la notion.\n3. Le langage d'évocation — parler de ce qui n'est pas présent : raconter un événement passé sans support d'image.\nLevier : début de phrase ou vocabulaire fourni.\n4. La métacognition — réfléchir sur sa façon d'apprendre : expliquer sa démarche, planifier, ajuster ses stratégies.\n5. L'automatisation — répéter un savoir jusqu'au réflexe fluide (tables de multiplication, lecture de mots simples) ; cela libère l'attention pour des tâches plus complexes.\n\nÀ retenir : lenteur n'est pas incapacité — on peut comprendre le sens mais être bloqué par un automatisme manquant, une attention courte ou un langage fragile.",
         "tip": "Observer le profil avant de différencier."
       },
       {
@@ -953,14 +960,14 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "diff_profils",
         "title": "Ardoise — Profils",
-        "prompt": "Écris quatre différences de profils d'élèves et, pour chacune, un levier de différenciation.",
+        "prompt": "Écris 4 différences de profils d'élèves, en points numérotés, avec pour chacune un levier de différenciation : 1) l'attention ; 2) le besoin de manipuler avant d'abstraire ; 3) le langage d'évocation ; 4) l'automatisation.",
         "checklist": [
-          "Attention : temps courts, tâche découpée",
-          "Manipulation : matériel concret, schémas",
-          "Langage : début de phrase, vocabulaire fourni",
-          "Automatisation : référentiel, entraînement ciblé"
+          "1) Attention limitée selon l'âge (5 à 10 minutes chez les plus jeunes, jusqu'à 25-30 minutes plus tard) → tâche découpée en temps courts",
+          "2) Besoin de manipuler pour comprendre avant d'abstraire → matériel concret (cubes, jetons), puis schémas",
+          "3) Langage d'évocation fragile (raconter ce qui n'est pas présent) → début de phrase, vocabulaire fourni",
+          "4) Automatisme manquant (ex. tables non automatisées) → référentiel à disposition, entraînement ciblé"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Pour chaque profil, écris toujours la paire : ce qui bloque → le levier qui débloque."
       }
     ]
   },
@@ -972,8 +979,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 5",
-        "title": "Maternelle : outil, autonomie, langue",
-        "body": "• Petite section : tracer la pluie au feutre, tenue de l'outil en cours, autonomie fragile, ATSEM présente.\n• Grande section : découper, coller dans l'ordre, raconter ; langue hétérogène, organisation spatiale fragile.",
+        "title": "Maternelle : outil, autonomie, langue s'apprennent",
+        "body": "En maternelle, tenir l'outil, être autonome sur sa feuille, se repérer dans la page et raconter sont des apprentissages, pas des évidences.\n\nPetite section — tracer la pluie : traits verticaux, des nuages aux fleurs, feuille A3, feutre vert à pointe moyenne (double niveau, 22 élèves, fin de premier trimestre).\n• Difficultés : tenue de l'outil en cours d'apprentissage, autonomie sur table fragile pour un tiers de la classe malgré l'ATSEM ; attention de 5 à 10 minutes, apprentissage par manipulation sensorielle, jeu et répétition.\n• Leviers : outil adapté, support avec repères, étayage de l'adulte, pictogrammes et rituels rassurants.\n\nGrande section — les Trois Petits Cochons : découper les images, les coller dans l'ordre chronologique, puis raconter (école urbaine en REP, 26 élèves).\n• Difficultés : maîtrise du français très hétérogène, accompagnement en langage pour plusieurs élèves ; organisation spatiale sur la feuille compliquée pour certains ; consigne triple.\n• Leviers : images déjà découpées pour certains, feuille avec cases ou repères, début de récit fourni — objectif gardé : ordonner et raconter.\n\nÀ retenir : adapter outil, support, repères et étayage oral pour que chacun accède à la même activité.",
         "tip": "En maternelle, l'outil et l'autonomie s'apprennent."
       },
       {
@@ -1086,14 +1093,14 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "diff_situations_maternelle",
         "title": "Ardoise — Maternelle",
-        "prompt": "Écris, pour la petite section puis la grande section, une difficulté et deux leviers de différenciation.",
+        "prompt": "Écris en 4 points numérotés, petite section d'abord, grande section ensuite : 1) la difficulté principale en petite section ; 2) deux leviers en petite section ; 3) les difficultés principales en grande section ; 4) deux leviers en grande section, en précisant l'objectif gardé.",
         "checklist": [
-          "PS : tenue de l'outil, autonomie fragile, ATSEM",
-          "PS leviers : outil adapté, support, étayage",
-          "GS : langue hétérogène, organisation spatiale",
-          "GS leviers : images prédécoupées, repères, début de récit fourni"
+          "1) Petite section : tenue de l'outil en cours, autonomie sur table fragile malgré l'ATSEM (tracer la pluie au feutre)",
+          "2) Leviers PS, deux au choix : outil adapté, support avec repères, étayage de l'adulte, pictogrammes et rituels",
+          "3) Grande section : langue très hétérogène et organisation spatiale fragile (découper, coller dans l'ordre, raconter)",
+          "4) Leviers GS, deux au choix : images déjà découpées, feuille avec cases ou repères, début de récit fourni ; objectif gardé : ordonner et raconter"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Même plan pour les deux sections : difficulté → leviers → objectif commun gardé."
       }
     ]
   },
@@ -1105,8 +1112,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 6",
-        "title": "Quatre situations, quatre blocages",
-        "body": "• CP : graphèmes complexes eau, au, en ; écart de lecture creusé.\n• CE2 : sujets et verbes en texte suivi ; attention, dyslexie.\n• CM1 : carte muette, repérage spatial. CM2 : division bloquée par les tables.",
+        "title": "Élémentaire : quatre situations, quatre blocages",
+        "body": "En élémentaire, le bon levier dépend du blocage analysé : un même élève peut réussir dans un domaine et être bloqué dans un autre.\n\n1. CP, lecture — début de troisième trimestre, écart creusé depuis janvier : certains lisent de petits romans en autonomie, d'autres peinent sur les graphèmes complexes eau, au, en.\nLevier : textes de longueur et de difficulté variées, même objectif de compréhension pour tous.\n2. CE2, grammaire — entourer les sujets en bleu, souligner les verbes en vert, indiquer le temps, dans un texte suivi : plus dur que sur phrases isolées (notions vues au CE1), surtout avec troubles de l'attention ou dyslexie ; consigne triple.\nLeviers : texte plus court, retour d'abord aux phrases isolées, appui sur le code couleur.\n3. CM1, géographie — carte muette : placer océans et grandes métropoles sur les points noirs (première évaluation bilan de l'année).\nLe repérage bloque les élèves manquant de représentation spatiale ou en difficulté de lecture.\nLeviers : carte avec quelques repères déjà placés, liste de noms fournie.\n4. CM2, division — poser et effectuer 1 464 ÷ 8, technique abordée la semaine précédente : le sens est compris, mais les tables de 6, 7 et 8 bloquent l'algorithme.\nLeviers : table de multiplication à disposition, nombres plus simples pour s'entraîner.\n\nÀ retenir : différencier par situation, pas par étiquette — nommer le blocage, justifier le levier, garder l'objectif commun.",
         "tip": "Différencier par situation, pas par étiquette."
       },
       {
@@ -1219,14 +1226,14 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "diff_situations_elementaire",
         "title": "Ardoise — Élémentaire",
-        "prompt": "Écris, pour deux situations au choix parmi CP, CE2, CM1, CM2, le blocage et le levier adapté.",
+        "prompt": "Choisis 2 situations parmi CP lecture, CE2 grammaire, CM1 géographie, CM2 division, et écris en 4 points numérotés : 1) situation A : niveau, domaine et blocage précis ; 2) le levier adapté à la situation A et l'objectif gardé ; 3) situation B : niveau, domaine et blocage précis ; 4) le levier adapté à la situation B et l'objectif gardé.",
         "checklist": [
-          "Situation nommée avec niveau et domaine",
-          "Blocage précis, pas « il est faible »",
-          "Levier adapté au blocage",
-          "Objectif commun maintenu"
+          "1) Situation A nommée (niveau et domaine) avec un blocage précis, pas « il est faible »",
+          "2) Levier A adapté à ce blocage précis, objectif commun maintenu",
+          "3) Situation B nommée (niveau et domaine) avec un blocage précis, différent du premier",
+          "4) Levier B adapté à ce blocage précis, objectif commun maintenu"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Pour chaque situation : blocage précis d'abord, levier ensuite — jamais l'inverse."
       }
     ]
   },
@@ -1238,8 +1245,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 7",
-        "title": "Un losange, une consigne unique",
-        "body": "• CM1, 24 élèves, classe hétérogène, climat bienveillant.\n• Consigne : losange de 5 cm de côté, diagonales 6 et 8 cm, puis écrire les étapes de vérification.\n• Questions : résultats différents ? Différenciation ? Qu'aurait-on pu apporter, et pourquoi ?",
+        "title": "Géométrie CM1 : un losange, une consigne unique",
+        "body": "Des résultats différents ne prouvent pas qu'il y a eu différenciation : si la consigne est identique pour tous, personne n'a différencié.\n\nLa situation — CM1, 24 élèves, école de quartier urbain mixte, classe hétérogène au climat bienveillant.\nObjectif : identifier et tracer des quadrilatères particuliers (carré, rectangle, losange) à partir de leurs propriétés : angles droits, côtés égaux, diagonales.\nLa consigne — feuille blanche, règle graduée, équerre, compas : « Construisez un losange de 5 cm de côté dont les diagonales mesurent 6 cm et 8 cm. Écrivez ensuite les étapes suivies pour vérifier qu'il s'agit bien d'un losange. »\n\nLes 3 questions d'analyse :\n1. Les résultats seront-ils différents ? Oui, très probablement : rythmes, aisance avec les outils et capacité à planifier diffèrent.\n2. Y a-t-il eu différenciation ? Non : consigne, support et outils identiques pour tous. Constater des écarts n'est pas différencier.\n3. Qu'aurait-on pu apporter, et pourquoi ?\n• Diagonales de 6 et 8 cm déjà tracées pour ceux qui ne savent pas par où commencer → ils se concentrent sur les côtés égaux et la vérification.\n• Programme de construction découpé en étapes pour ceux que la consigne longue surcharge ; binômes et outils différenciés selon l'aisance.\n• Début de phrase « C'est un losange car... » pour ceux que l'écriture bloque alors qu'ils ont compris la géométrie.\n\nÀ retenir : proposer des adaptations précises et justifiées, en maintenant l'objectif commun : construire le losange et vérifier ses propriétés.",
         "tip": "Des résultats différents ne prouvent pas une différenciation."
       },
       {
@@ -1352,14 +1359,14 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "diff_geometrie",
         "title": "Ardoise — Analyser la séance",
-        "prompt": "Écris l'analyse de la séance de géométrie : résultats, différenciation, leviers possibles et pourquoi.",
+        "prompt": "Écris l'analyse de la séance de géométrie CM1 en 4 points numérotés : 1) la situation et la consigne ; 2) y a-t-il eu différenciation ? pourquoi ? ; 3) trois leviers qu'on aurait pu apporter ; 4) la justification de chaque levier par un besoin d'élève.",
         "checklist": [
-          "Situation : CM1, losange 5 cm, diagonales 6 et 8 cm, vérification écrite",
-          "Constat : consigne unique, donc pas de différenciation malgré des résultats différents",
-          "Trois leviers : support, étapes, organisation ou production",
-          "Justification de chaque levier par un besoin d'élève"
+          "1) Situation : CM1, losange de 5 cm de côté, diagonales de 6 et 8 cm, étapes de vérification à écrire",
+          "2) Non, pas de différenciation : consigne unique pour tous, même si les résultats diffèrent",
+          "3) Trois leviers au choix : diagonales déjà tracées, programme découpé en étapes, binômes ou outils différenciés, début de phrase « C'est un losange car... »",
+          "4) Chaque levier justifié par un besoin précis (ne sait pas commencer, surcharge, écriture bloquante…) et objectif commun maintenu"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Réponds aux 3 questions dans l'ordre : résultats ? différenciation ? qu'apporter, et pourquoi ?"
       }
     ]
   },
@@ -1371,8 +1378,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 8",
-        "title": "L'équité pédagogique",
-        "body": "• Traiter tous les élèves à l'identique creuse les écarts.\n• Équité : adapter l'action aux besoins pour rendre l'égalité effective.\n• Différenciation et école inclusive : traduction scolaire de la République sociale.",
+        "title": "Égalité et équité : la réussite de tous",
+        "body": "Traiter tous les élèves à l'identique semble juste, mais cela creuse les écarts : les déjà à l'aise profitent de la situation, les autres restent bloqués.\n\n1. Égalité de traitement ≠ égalité des chances — ne pas voir les différences, c'est l'indifférence aux différences de Perrenoud : elle favorise les déjà favorisés.\n2. L'équité pédagogique — adapter l'action de l'enseignant aux besoins pour rendre l'égalité effective, réelle et pas seulement formelle.\nEx. : plus d'étayage pour celui qui en a besoin, support allégé pour celui qui se perd sur la feuille, outil de référence pour celui qu'un automatisme bloque.\n3. Sans baisser l'exigence — mêmes objectifs, chemins différents, justifiés par l'observation des élèves.\nL'aide n'est pas un passe-droit : elle compense un obstacle précis et vise la même exigence finale pour tous.\n4. L'enjeu — la réussite de tous par la différenciation, pas seulement celle des plus rapides.\nDifférenciation et école inclusive sont la traduction scolaire de la République sociale : un accès effectif de chaque élève à l'éducation.\n\nÀ retenir : l'égalité comme principe, l'équité comme moyen de la rendre réelle, la réussite de tous comme enjeu.",
         "tip": "Mêmes objectifs, chemins différents, justifiés par l'observation."
       },
       {
@@ -1485,15 +1492,15 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "diff_equite",
         "title": "Ardoise — Argument final",
-        "prompt": "Écris un paragraphe argumenté : pourquoi différencier est-il une exigence d'égalité, et pas son contraire ?",
+        "prompt": "Écris un paragraphe argumenté en 5 points numérotés : pourquoi différencier est-il une exigence d'égalité, et pas son contraire ? 1) la définition de Perrenoud ; 2) l'effet du traitement identique pour tous ; 3) ce qu'est l'équité pédagogique ; 4) un exemple concret de classe ; 5) ta conclusion.",
         "checklist": [
-          "Définition de Perrenoud citée",
-          "Identique pour tous = écarts creusés",
-          "Équité : objectifs communs, moyens adaptés aux besoins",
-          "Exemple concret de classe à l'appui",
-          "Conclusion : réussite de tous"
+          "1) Définition de Perrenoud citée : rompre avec l'indifférence aux différences",
+          "2) Traitement identique pour tous = écarts creusés, les déjà favorisés avantagés",
+          "3) Équité pédagogique : objectifs communs, moyens adaptés aux besoins, égalité rendue effective",
+          "4) Exemple concret de classe à l'appui (étayage, support allégé, outil de référence…)",
+          "5) Conclusion : la réussite de tous, sans baisser l'exigence"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Plan de copie : définition → problème → équité → exemple → réussite de tous."
       }
     ]
   }
@@ -2462,8 +2469,8 @@ const PHRASES_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 1",
-        "title": "Quatre piliers",
-        "body": "• Liberté de conscience et de culte.\n• Séparation : autonomie entre État et cultes.\n• Neutralité des services publics. Égalité : non-discrimination selon les croyances.",
+        "title": "La laïcité : quatre piliers",
+        "body": "La laïcité est d'abord une garantie des libertés fondamentales : elle n'interdit pas de croire, elle protège la liberté de chacun.\n\n1. Liberté — liberté de conscience et de culte (article 1er de la loi de 1905).\n2. Séparation — autonomie stricte entre l'État et les cultes : aucun culte reconnu ni subventionné (article 2 de la loi de 1905).\n3. Neutralité — impartialité des services publics et de leurs agents : l'enseignant incarne la neutralité de l'École.\n4. Égalité — non-discrimination selon les croyances : ni privilège, ni désavantage pour ses convictions.\nRepère : la journée nationale de la laïcité à l'École est fixée au 9 décembre, date de la loi de 1905.\n\nÀ retenir : liberté, séparation, neutralité, égalité — les quatre piliers, dans cet ordre.",
         "tip": "Liberté, séparation, neutralité, égalité."
       },
       {
@@ -2576,14 +2583,14 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "lai_piliers",
         "title": "Ardoise — Quatre piliers",
-        "prompt": "Écris les quatre piliers de la laïcité, avec une phrase d'explication pour chacun.",
+        "prompt": "Écris les quatre piliers de la laïcité en 4 points numérotés, avec une phrase d'explication pour chacun : 1) la liberté ; 2) la séparation ; 3) la neutralité ; 4) l'égalité.",
         "checklist": [
-          "Liberté de conscience et de culte",
-          "Séparation entre État et cultes",
-          "Neutralité des services publics",
-          "Égalité, non-discrimination selon les croyances"
+          "1) Liberté : liberté de conscience et de culte, garantie par l'article 1er de 1905",
+          "2) Séparation : autonomie entre l'État et les cultes, aucun culte subventionné ni reconnu (article 2)",
+          "3) Neutralité : impartialité des services publics et de leurs agents",
+          "4) Égalité : non-discrimination selon les croyances, ni privilège ni désavantage"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Récite les 4 mots dans l'ordre — liberté, séparation, neutralité, égalité — puis explique chacun."
       }
     ]
   },
@@ -2595,8 +2602,8 @@ const PHRASES_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 2",
-        "title": "Croire, ne pas croire, changer",
-        "body": "• Liberté absolue de croire ou de ne pas croire.\n• Liberté de changer ou d'abandonner sa religion.\n• Article 1er de 1905 : liberté de conscience et libre exercice des cultes, sous les restrictions de l'ordre public.",
+        "title": "Liberté de conscience : croire, ne pas croire, changer",
+        "body": "Croire, ne pas croire, changer ou abandonner sa religion : ce sont des libertés protégées, pas des fautes.\n\n1. Une liberté absolue — chaque individu choisit librement ses convictions philosophiques ou religieuses : c'est l'émancipation individuelle.\n2. Changer ou abandonner sa religion est aussi une liberté garantie par la loi.\n3. Le texte à citer — article 1er de la loi de 1905 : « La République assure la liberté de conscience. Elle garantit le libre exercice des cultes sous les seules restrictions édictées ci-après dans l'intérêt de l'ordre public. »\n4. La seule limite — l'ordre public : il encadre l'exercice du culte (pas de troubles, pas de prosélytisme à l'école), sans toucher à la conscience elle-même.\nCroire librement est un droit ; imposer sa religion aux autres, c'est du prosélytisme, interdit.\n\nÀ retenir : article 1er de 1905 = liberté de conscience et libre exercice des cultes, seule limite : l'ordre public.",
         "tip": "Article 1er : liberté de conscience."
       },
       {
@@ -2709,14 +2716,14 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "lai_liberte",
         "title": "Ardoise — Article 1er",
-        "prompt": "Écris de mémoire l'article 1er de la loi de 1905 et explique-le en deux phrases.",
+        "prompt": "Écris en 4 points numérotés : 1) le début de l'article 1er de la loi de 1905 ; 2) la suite de l'article 1er ; 3) la seule limite prévue ; 4) l'explication en une phrase : quelles libertés sont protégées ?",
         "checklist": [
-          "« La République assure la liberté de conscience »",
-          "« Elle garantit le libre exercice des cultes »",
-          "Seule limite : l'ordre public",
-          "Explication : croire, ne pas croire, changer sont des libertés"
+          "1) « La République assure la liberté de conscience »",
+          "2) « Elle garantit le libre exercice des cultes »",
+          "3) Seule limite : les restrictions édictées dans l'intérêt de l'ordre public",
+          "4) Explication : croire, ne pas croire, changer ou abandonner sa religion sont des libertés protégées"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Cite l'article 1er en deux temps : assurer la conscience, garantir l'exercice — puis la limite."
       }
     ]
   },
@@ -2728,8 +2735,8 @@ const PHRASES_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 3",
-        "title": "Ni subvention, ni prosélytisme",
-        "body": "• Article 2 de 1905 : l'État ne subventionne aucun culte, fin de la reconnaissance officielle.\n• Indépendance mutuelle du politique et du religieux.\n• Agents publics : stricte neutralité, aucun signe convictionnel, prosélytisme interdit.",
+        "title": "Séparation et neutralité : ni subvention, ni prosélytisme",
+        "body": "L'État ne finance aucun culte, et ses agents ne montrent aucune conviction : deux règles, deux articles à ne pas confondre.\n\n1. La séparation — article 2 de la loi de 1905 : l'État ne reconnaît et ne subventionne aucun culte ; fin de la reconnaissance officielle et du budget des cultes.\n2. L'indépendance mutuelle — le politique ne s'immisce pas dans le dogme, le religieux n'édicte pas la loi civile : ni tutelle, ni persécution.\n3. La neutralité des agents — les agents publics, dont l'enseignant en classe, observent une stricte neutralité philosophique, religieuse et politique.\nConcrètement : aucun signe d'appartenance convictionnelle en service, prosélytisme interdit.\n4. Le cas des parents — un parent accompagnateur est un usager du service public, pas un agent : il n'est pas soumis à la neutralité stricte et reste autorisé, sauf prosélytisme.\n\nÀ retenir : article 2 = séparation ; agent public = neutralité stricte ; parent = usager, autorisé sauf prosélytisme.",
         "tip": "Séparation et neutralité des agents."
       },
       {
@@ -2842,14 +2849,14 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "lai_separation",
         "title": "Ardoise — Séparation",
-        "prompt": "Écris un paragraphe : séparation, neutralité des agents, et pourquoi les parents ne sont pas concernés de la même façon.",
+        "prompt": "Écris en 4 points numérotés : 1) l'article 2 de la loi de 1905 ; 2) l'indépendance mutuelle du politique et du religieux ; 3) la neutralité des agents publics ; 4) pourquoi les parents accompagnateurs ne sont pas concernés de la même façon.",
         "checklist": [
-          "Article 2 de 1905 : aucun culte subventionné ni reconnu",
-          "Indépendance mutuelle politique et religieux",
-          "Agents publics : neutralité stricte, pas de prosélytisme",
-          "Parents : usagers, pas agents, autorisés sauf prosélytisme"
+          "1) Article 2 de 1905 : aucun culte reconnu ni subventionné, fin du budget des cultes",
+          "2) Indépendance mutuelle : le politique hors du dogme, le religieux hors de la loi civile",
+          "3) Agents publics : neutralité stricte, aucun signe convictionnel en service, pas de prosélytisme",
+          "4) Parents : usagers, pas agents, donc autorisés sauf prosélytisme"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Oppose les deux statuts : l'agent, neutre ; le parent, usager."
       }
     ]
   },
@@ -2861,8 +2868,8 @@ const PHRASES_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 4",
-        "title": "Deux visions de la séparation",
-        "body": "• Contexte : rupture avec le Vatican, querelles des congrégations, France divisée.\n• Émile Combes : laïcité de combat, anticléricalisme.\n• Aristide Briand, rapporteur : conciliation, liberté, paix civile. C'est son texte qui l'emporte.",
+        "title": "1905 : Combes contre Briand, le compromis libéral",
+        "body": "La loi de 1905 n'est pas une loi contre les religions : c'est le compromis libéral d'Aristide Briand qui l'emporte sur la laïcité de combat.\n\n1. Le contexte — une France divisée : rupture avec le Vatican, querelles des congrégations, affrontement à la Chambre.\n2. Émile Combes — la laïcité de combat : anticléricalisme, volonté de soumettre l'Église à l'État.\n3. Aristide Briand, rapporteur de la loi — la conciliation : liberté, libre exercice des cultes, sans persécution ni tutelle.\n4. Le résultat — le texte de Briand l'emporte : une loi de liberté qui garantit la paix civile.\nL'esprit originel de 1905 : émancipation, liberté et cohésion nationale.\n\nÀ retenir : Combes = combat anticlérical ; Briand, rapporteur = conciliation et liberté. C'est Briand qui gagne.",
         "tip": "Briand l'emporte : loi de liberté."
       },
       {
@@ -2975,14 +2982,14 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "lai_histoire",
         "title": "Ardoise — 1905",
-        "prompt": "Écris un paragraphe argumenté sur les débats de 1905 et le compromis final.",
+        "prompt": "Écris un paragraphe argumenté en 4 points numérotés sur les débats de 1905 : 1) le contexte ; 2) la vision d'Émile Combes ; 3) la vision d'Aristide Briand ; 4) le compromis final et son esprit.",
         "checklist": [
-          "Contexte : France divisée, Vatican, congrégations",
-          "Combes : laïcité de combat, anticléricalisme",
-          "Briand, rapporteur : conciliation, liberté, libre exercice des cultes",
-          "Résultat : loi de liberté, paix civile, cohésion nationale"
+          "1) Contexte : France divisée, rupture avec le Vatican, querelles des congrégations",
+          "2) Combes : laïcité de combat, anticléricalisme, soumettre l'Église à l'État",
+          "3) Briand, rapporteur : conciliation, liberté, libre exercice des cultes sans persécution ni tutelle",
+          "4) Résultat : loi de liberté, paix civile ; esprit originel : émancipation, liberté, cohésion nationale"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Deux hommes, deux visions, un résultat : contexte → Combes → Briand → compromis."
       }
     ]
   },
@@ -2994,8 +3001,8 @@ const PHRASES_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 5",
-        "title": "Quatre dates",
-        "body": "• 1905 : séparation des Églises et de l'État.\n• 1958 : Constitution, article 1er, République laïque.\n• 2004 : signes ostensibles à l'école publique. 2010 : dissimulation du visage dans l'espace public.",
+        "title": "La laïcité en quatre dates : 1905, 1958, 2004, 2010",
+        "body": "Quatre dates, quatre contenus différents : le piège est de les confondre, surtout 1905 et 2004.\n\n1. 1905, le 9 décembre — loi de séparation des Églises et de l'État, l'acte fondateur.\nC'est aussi la journée nationale de la laïcité à l'École.\n2. 1958 — Constitution de la Ve République, article 1er : la France est une République « indivisible, laïque, démocratique et sociale ». La laïcité devient constitutionnelle.\n3. 2004, le 15 mars — loi sur les signes ostensibles dans les écoles, collèges et lycées publics ; les signes discrets restent tolérés.\n4. 2010 — loi interdisant la dissimulation du visage dans l'espace public, au nom de la sécurité et de l'ordre public ; elle concerne l'espace public entier, pas seulement l'école.\n\nÀ retenir : 1905 sépare l'État et les cultes ; 2004 encadre les signes des élèves à l'école publique.",
         "tip": "1905, 1958, 2004, 2010."
       },
       {
@@ -3108,14 +3115,14 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "lai_lois",
         "title": "Ardoise — Quatre dates",
-        "prompt": "Écris les quatre étapes législatives, avec date et contenu de chacune.",
+        "prompt": "Écris les quatre étapes législatives en 4 points numérotés, avec pour chacune la date exacte et son contenu : 1) 1905 ; 2) 1958 ; 3) 2004 ; 4) 2010.",
         "checklist": [
-          "1905 : séparation des Églises et de l'État",
-          "1958 : Constitution, article 1er, République laïque",
-          "2004, 15 mars : signes ostensibles à l'école publique",
-          "2010 : dissimulation du visage, ordre public"
+          "1) 1905, 9 décembre : séparation des Églises et de l'État",
+          "2) 1958 : Constitution, article 1er, République indivisible, laïque, démocratique et sociale",
+          "3) 2004, 15 mars : signes ostensibles interdits à l'école publique, signes discrets tolérés",
+          "4) 2010 : dissimulation du visage interdite dans l'espace public, ordre public"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Pour chaque date, écris le couple date + contenu : ne donne jamais une date seule."
       }
     ]
   },
@@ -3127,8 +3134,8 @@ const PHRASES_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 6",
-        "title": "Ne jamais rester isolé",
-        "body": "• Charte de la laïcité à l'École : 15 articles, affichée dans toutes les écoles.\n• Vademecum Éduscol : réponses juridiques et pratiques.\n• Signalement d'atteinte à la laïcité, équipe académique Valeurs de la République.",
+        "title": "Charte, vademecum, signalement : ne jamais rester isolé",
+        "body": "Face à une situation de laïcité, l'enseignant ne tranche pas seul : il s'appuie sur des textes et sur une équipe.\n\n1. La charte de la laïcité à l'École — un texte explicatif de 15 articles, affiché de manière visible à l'entrée de toutes les écoles, pour faire comprendre les principes.\n2. Le vademecum de la laïcité — le guide opérationnel Éduscol : des réponses juridiques et pratiques aux situations d'école, à consulter avant de trancher un cas.\n3. Le signalement — en cas d'atteinte au principe de laïcité : signaler, s'appuyer sur la direction et l'IEN, et sur l'équipe académique Valeurs de la République.\n4. La posture — dialoguer avec les familles sans renoncer aux principes, travailler en équipe.\nLes trois leviers à retenir : charte, partenariat avec les familles, travail d'équipe.\n\nÀ retenir : charte affichée, vademecum consulté, signalement si atteinte — et jamais rester isolé.",
         "tip": "Charte, vademecum, signalement, équipe."
       },
       {
@@ -3241,14 +3248,14 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "lai_outils",
         "title": "Ardoise — Outils",
-        "prompt": "Écris les outils de l'enseignant face à une situation de laïcité, et la posture à tenir.",
+        "prompt": "Écris en 4 points numérotés les outils et la posture de l'enseignant face à une situation de laïcité : 1) la charte ; 2) le vademecum ; 3) le signalement et l'équipe d'appui ; 4) la posture à tenir avec les familles et les collègues.",
         "checklist": [
-          "Charte de la laïcité, 15 articles, affichée",
-          "Vademecum Éduscol, réponses juridiques et pratiques",
-          "Signalement, équipe académique Valeurs de la République",
-          "Dialogue avec les familles, travail d'équipe, jamais isolé"
+          "1) Charte de la laïcité à l'École : 15 articles, affichée de manière visible à l'entrée",
+          "2) Vademecum Éduscol : guide opérationnel, réponses juridiques et pratiques",
+          "3) Signalement d'une atteinte à la laïcité : direction, IEN, équipe académique Valeurs de la République",
+          "4) Posture : dialogue avec les familles sans renoncer aux principes, travail d'équipe, jamais isolé"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Trois outils puis une posture : charte, vademecum, signalement — et l'équipe."
       }
     ]
   },
@@ -3260,8 +3267,8 @@ const PHRASES_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 7",
-        "title": "Pas d'enseignement à la carte",
-        "body": "• Refus de musique : éducation musicale obligatoire, entretien avec la famille, directeur et IEN si refus persistant.\n• Natation : seul un certificat médical d'inaptitude dispense, tenues selon le règlement.",
+        "title": "Enseignements obligatoires : pas d'enseignement à la carte",
+        "body": "Les programmes s'imposent à tous les élèves : on dialogue avec la famille, mais on ne renonce pas au principe.\n\nCas 1 — Refus de musique (CE2-CM1) : des parents refusent que leur enfant chante, pour convictions religieuses.\n• L'éducation musicale est obligatoire, inscrite au Code de l'éducation : pas d'enseignement à la carte.\n• D'abord un entretien avec la famille : expliquer le projet pédagogique.\n• Si le refus persiste : informer le directeur et l'IEN.\n\nCas 2 — Dispense de natation (CP-CE1) : demande d'exemption ou de tenue couvrante intégrale.\n• Seul un certificat médical d'inaptitude dispense du cycle piscine ; pas de dispense sur motif religieux, un mot des parents ne suffit pas.\n• Les tenues sont régies par le règlement de la piscine et de l'école : hygiène et sécurité, cadre commun à tous.\n\nÀ retenir : obligatoire pour tous, dialogue sans renoncer ; pour la natation, seul le certificat médical dispense.",
         "tip": "Obligatoire pour tous, dialogue sans renoncer."
       },
       {
@@ -3374,14 +3381,14 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "lai_cas_enseignement",
         "title": "Ardoise — Cas musique et natation",
-        "prompt": "Écris la réponse professionnelle complète pour le refus de musique, puis pour la dispense de natation.",
+        "prompt": "Écris la réponse professionnelle en 4 points numérotés : d'abord le refus de musique, ensuite la natation. 1) le principe pour la musique ; 2) la première démarche auprès de la famille ; 3) si le refus persiste ; 4) la règle pour la dispense de natation et les tenues.",
         "checklist": [
-          "Musique : obligatoire, Code de l'éducation, pas d'enseignement à la carte",
-          "Entretien avec la famille, expliquer le projet pédagogique",
-          "Si refus persistant : directeur et IEN",
-          "Natation : certificat médical seulement, règlement hygiène et sécurité"
+          "1) Musique : enseignement obligatoire, Code de l'éducation, pas d'enseignement à la carte",
+          "2) Entretien avec la famille : expliquer le projet pédagogique, dialoguer sans renoncer",
+          "3) Si le refus persiste : informer le directeur et l'IEN",
+          "4) Natation : seul un certificat médical d'inaptitude dispense ; tenues selon le règlement de la piscine et de l'école, hygiène et sécurité"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Musique en trois temps — principe, entretien, direction et IEN — puis la règle natation."
       }
     ]
   },
@@ -3393,8 +3400,8 @@ const PHRASES_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 8",
-        "title": "Distinguer pratique et prosélytisme",
-        "body": "• Signe ostensible interdit depuis 2004, signe discret toléré.\n• Parent accompagnateur : usager, autorisé sauf prosélytisme.\n• Mixité et égalité filles-garçons non négociables. Propos stigmatisants interrompus immédiatement.",
+        "title": "Vie de l'école : distinguer pratique libre et prosélytisme",
+        "body": "La règle qui tranche les cas pratiques : la pratique individuelle est libre, le prosélytisme et le jugement des autres sont interdits.\n\n1. Le signe d'un élève — loi de 2004 : les signes ostensibles sont interdits à l'école publique (ex. grande croix, main de Fatma bien visible), les signes discrets sont tolérés (ex. petite médaille).\nRéponse : discernement, apaisement, dialogue avec la famille.\n2. Le parent accompagnateur — une maman voilée en sortie est une usagère, pas un agent public : autorisée, sauf prosélytisme.\nSi un autre parent conteste sa présence : le recadrer et rappeler le droit.\n3. La mixité refusée — un élève refuse un binôme avec une fille en EPS ou en danse : l'égalité filles-garçons et la mixité sont non négociables.\nRéponse : le binôme est maintenu, activité comme prévu, entretien si le refus persiste.\n4. Les propos à la cantine — ne pas manger un aliment est une pratique libre ; dire « nourriture d'impurs, vous irez en enfer » est une stigmatisation : interrompre les propos immédiatement.\nChacun est libre de ses choix, nul ne juge autrui.\n\nÀ retenir : pratique libre, oui ; prosélytisme, refus de mixité et propos stigmatisants, non.",
         "tip": "Pratique libre, prosélytisme et jugement interdits."
       },
       {
@@ -3507,14 +3514,14 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "lai_cas_vie_ecole",
         "title": "Ardoise — Quatre cas",
-        "prompt": "Écris la réponse professionnelle pour : signe d'élève, parent accompagnateur, mixité refusée, propos à la cantine.",
+        "prompt": "Écris la réponse professionnelle pour 4 cas, en points numérotés : 1) un élève porte un signe religieux ; 2) un parent accompagnateur porte un voile en sortie ; 3) un élève refuse un binôme mixte ; 4) des propos stigmatisants à la cantine.",
         "checklist": [
-          "Signe : ostensible interdit, discret toléré, dialogue famille",
-          "Parent : usager, autorisé sauf prosélytisme, rappeler le droit",
-          "Mixité : égalité filles-garçons non négociable, binôme maintenu",
-          "Cantine : interdit alimentaire libre, propos stigmatisants interrompus"
+          "1) Signe : ostensible interdit depuis 2004, discret toléré ; discernement et dialogue avec la famille",
+          "2) Parent : usager, pas agent, autorisé sauf prosélytisme ; rappeler le droit si contestation",
+          "3) Mixité : égalité filles-garçons non négociable, binôme maintenu, entretien si persistance",
+          "4) Cantine : interdit alimentaire personnel libre, mais propos stigmatisants interrompus immédiatement"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Pour chaque cas : la règle de droit d'abord, la réponse professionnelle ensuite."
       }
     ]
   }
@@ -4483,8 +4490,8 @@ const MUSIQUE_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 1",
-        "title": "Connaître, assimiler, transmettre",
-        "body": "• Drapeau tricolore et devise : article 2 de la Constitution.\n• Marseillaise : Rouget de Lisle, 1792, officielle en 1879.\n• Marianne au bonnet phrygien, sceau de l'État, 14 juillet, coq non officiel, faisceau de licteur.",
+        "title": "Les symboles de la République : officiels ou d'usage ?",
+        "body": "Connaître, assimiler, transmettre les symboles — et savoir distinguer les symboles officiels du symbole d'usage non officiel.\n\nOfficiels, à l'article 2 de la Constitution : le drapeau, la devise et l'hymne.\n1. Le drapeau tricolore — bleu, blanc, rouge : union du blanc royal et des couleurs de Paris, bleu et rouge ; adoption officielle le 15 février 1794. Il symbolise l'union de la Nation.\n2. La devise — Liberté, Égalité, Fraternité (détaillée à l'étape suivante).\n3. La Marseillaise — chant de guerre pour l'armée du Rhin, composé par Rouget de Lisle en 1792, hymne officiel en 1879 : chant de liberté contre la tyrannie, unité nationale.\n\nAutres symboles à connaître :\n4. Marianne — au bonnet phrygien, symbole d'affranchissement des esclaves et du peuple libre : elle incarne la liberté et la démocratie.\n5. Le sceau de l'État — Liberté assise, 1848, graveur Jacques-Jean Barre ; détenu par le garde des Sceaux, il marque l'autorité et la continuité.\n6. Le 14 juillet — fête nationale par la loi du 6 juillet 1880 : 1789, fin de l'absolutisme, et 1790, fête de la Fédération et concorde nationale.\n7. Le faisceau de licteur — des baguettes liées : l'union fait la force (on le voit sur le passeport français).\n8. Le coq gaulois — symbole d'usage non officiel : vigilance et fierté, sport et diplomatie.\n\nÀ retenir : article 2 = drapeau, devise, Marseillaise ; le coq est le seul non officiel de la liste.",
         "tip": "Symboles officiels et non officiels."
       },
       {
@@ -4597,14 +4604,14 @@ const MUSIQUE_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "val_symboles",
         "title": "Ardoise — Symboles",
-        "prompt": "Écris les symboles de la République, avec date ou référence et signification pour chacun.",
+        "prompt": "Écris les symboles de la République en 4 points numérotés, avec date ou référence et signification : 1) le drapeau tricolore ; 2) la Marseillaise ; 3) Marianne ; 4) quatre repères courts : a) le sceau de l'État, b) le 14 juillet, c) le coq, d) le faisceau de licteur.",
         "checklist": [
-          "Drapeau 1794, article 2, union de la Nation",
-          "Marseillaise 1792, Rouget de Lisle, officielle 1879",
-          "Marianne, bonnet phrygien, affranchissement",
-          "Sceau 1848, 14 juillet loi de 1880, coq non officiel, faisceau union"
+          "1) Drapeau tricolore : adoption officielle en 1794, article 2 de la Constitution, union de la Nation (blanc royal et couleurs de Paris)",
+          "2) Marseillaise : Rouget de Lisle, 1792, hymne officiel en 1879, article 2",
+          "3) Marianne : bonnet phrygien, affranchissement, peuple libre, liberté et démocratie",
+          "4) Sceau de l'État 1848, Liberté assise ; 14 juillet, loi du 6 juillet 1880 ; coq d'usage non officiel ; faisceau de licteur, l'union fait la force"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Commence par les trois symboles de l'article 2, puis les repères courts du point 4."
       }
     ]
   },
@@ -4616,8 +4623,8 @@ const MUSIQUE_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 2",
-        "title": "Trois valeurs indissociables",
-        "body": "• Liberté : autonomie de la conscience, DDHC articles 4 et 10.\n• Égalité : en droit, refus des privilèges, article 1er de la DDHC.\n• Fraternité : lien social, principe constitutionnel depuis 2018. Devise officialisée en 1848.",
+        "title": "Liberté, Égalité, Fraternité : trois valeurs indissociables",
+        "body": "La devise, formulée en 1790 et officialisée en 1848 sous la IIe République, est à l'article 2 de la Constitution de 1958 et au fronton des écoles : trois droits indissociables.\n\n1. Liberté — l'autonomie de la conscience : faire tout ce qui ne nuit pas à autrui.\nRéférences : DDHC, articles 4 et 10 ; loi de 1905 pour la liberté de conscience.\nÀ l'école : esprit critique et jugement autonome des élèves, neutralité du maître.\n2. Égalité — l'égalité en droit, le refus des privilèges de naissance.\nRéférences : article 1er de la DDHC, Constitution de 1958.\nÀ l'école : école gratuite pour tous, filles et garçons, inclusion et mixité.\n3. Fraternité — le lien social et la solidarité, le secours mutuel ; pas seulement une valeur morale : un principe constitutionnel depuis 2018, consacré par le Conseil constitutionnel.\nÀ l'école : travail collectif et coopération, entraide, lutte contre le harcèlement.\n\nÀ retenir : liberté de conscience, égalité en droit, fraternité comme lien social — devise de 1848, article 2.",
         "tip": "Liberté, égalité, fraternité, article 2."
       },
       {
@@ -4730,14 +4737,14 @@ const MUSIQUE_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "val_devise",
         "title": "Ardoise — Trois valeurs",
-        "prompt": "Écris, pour liberté, égalité, fraternité : définition, référence juridique, application à l'école.",
+        "prompt": "Écris en 4 points numérotés : pour chaque valeur, la définition, la référence juridique et une application à l'école. 1) la liberté ; 2) l'égalité ; 3) la fraternité ; 4) la devise elle-même : dates et place dans la Constitution.",
         "checklist": [
-          "Liberté : conscience, DDHC 4 et 10, esprit critique",
-          "Égalité : en droit, DDHC article 1er, inclusion et mixité",
-          "Fraternité : solidarité, principe constitutionnel 2018, coopération",
-          "Devise 1848, article 2, fronton des écoles"
+          "1) Liberté : autonomie de la conscience, DDHC articles 4 et 10 ; à l'école, esprit critique et neutralité du maître",
+          "2) Égalité : égalité en droit, refus des privilèges, article 1er de la DDHC ; à l'école, gratuité, inclusion et mixité",
+          "3) Fraternité : lien social et solidarité, principe constitutionnel depuis 2018 ; à l'école, coopération et lutte contre le harcèlement",
+          "4) Devise : formulée en 1790, officialisée en 1848, article 2 de la Constitution, au fronton des écoles"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Même trio pour chaque valeur : définition → référence → application à l'école."
       }
     ]
   },
@@ -4749,8 +4756,8 @@ const MUSIQUE_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 3",
-        "title": "Dêmos et kratos",
-        "body": "• Athènes, Ve siècle avant J.-C. : tirage au sort, Ecclésia, mais exclusion des femmes, métèques et esclaves.\n• Tournant représentatif : délégation aux élus, contrôle citoyen.\n• Trois dimensions en tension : représentation, délibération, participation.",
+        "title": "Définir la démocratie : du peuple au pouvoir",
+        "body": "Démocratie vient de dêmos, le peuple, et kratos, le pouvoir : le pouvoir du peuple. Mais qui est « le peuple », et comment exerce-t-il ce pouvoir ?\n\n1. Athènes, Ve siècle avant J.-C. — démocratie directe : tirage au sort des magistrats, Ecclésia, l'assemblée des citoyens.\nLimite majeure : les femmes, les métèques et les esclaves en sont exclus. Directe, mais pas pour tous.\n2. Le tournant représentatif — dans la démocratie moderne, le pouvoir est délégué aux élus, avec des élections périodiques et un contrôle citoyen.\nSans élection ni contrôle, pas de démocratie.\n3. La souveraineté — elle appartient exclusivement au peuple (article 3 de la Constitution) : gouvernement du peuple, par le peuple et pour le peuple (article 2).\n4. Trois dimensions en tension — représenter (déléguer aux élus), délibérer (débattre rationnellement avant le vote), participer (prendre part directement aux décisions).\n\nÀ retenir : dêmos et kratos à Athènes, puis représentation, délibération, participation — trois dimensions à articuler.",
         "tip": "Représenter, délibérer, participer."
       },
       {
@@ -4863,14 +4870,14 @@ const MUSIQUE_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "val_democratie_def",
         "title": "Ardoise — Définir la démocratie",
-        "prompt": "Écris une définition complète de la démocratie, d'Athènes à aujourd'hui.",
+        "prompt": "Écris une définition de la démocratie en 4 points numérotés, d'Athènes à aujourd'hui : 1) l'origine du mot et Athènes ; 2) la limite de la démocratie athénienne ; 3) le tournant représentatif ; 4) les trois dimensions de la démocratie aujourd'hui.",
         "checklist": [
-          "Dêmos et kratos, Athènes, tirage au sort, Ecclésia",
-          "Limite : femmes, métèques, esclaves exclus",
-          "Tournant représentatif : élus, contrôle, élections périodiques",
-          "Trois dimensions : représentation, délibération, participation"
+          "1) Dêmos (le peuple) et kratos (le pouvoir) ; Athènes, Ve siècle avant J.-C., tirage au sort et Ecclésia",
+          "2) Limite : femmes, métèques et esclaves exclus de la démocratie athénienne",
+          "3) Tournant représentatif : délégation aux élus, élections périodiques, contrôle citoyen",
+          "4) Trois dimensions en tension : représentation, délibération, participation"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Suis la chronologie : Athènes → sa limite → représentation → trois dimensions."
       }
     ]
   },
@@ -4882,8 +4889,8 @@ const MUSIQUE_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 4",
-        "title": "Quatre critères",
-        "body": "• Souveraineté et scrutin libre ; État de droit et séparation des pouvoirs.\n• Libertés publiques ; pluralisme et protection des minorités.\n• Un scrutin seul ne fait pas une démocratie. France : 7,99 sur 10 au Democracy Index 2024, démocratie imparfaite.",
+        "title": "Les critères de la démocratie : au-delà des urnes",
+        "body": "Un scrutin seul ne fait pas une démocratie : sans libertés ni État de droit, l'élection peut légitimer un pouvoir autoritaire. Il faut quatre critères réunis.\n\n1. Souveraineté et scrutin — des élections libres, régulières et transparentes, avec possibilité d'alternance.\n2. État de droit et séparation des pouvoirs — les gouvernants sont soumis à la loi, les pouvoirs se contrôlent mutuellement.\n3. Libertés publiques — liberté d'expression, de la presse, de conscience, d'association.\n4. Pluralisme et protection des minorités — l'opposition est protégée, contre la tyrannie de la majorité.\n\nMesurer : au Democracy Index 2024 (EIU), la France obtient 7,99 sur 10 et est classée démocratie imparfaite.\nÀ citer avec l'indice, l'année et le score.\n\nÀ retenir : scrutin, État de droit, libertés, pluralisme — les quatre ensemble, jamais le scrutin seul.",
         "tip": "Scrutin, État de droit, libertés, pluralisme."
       },
       {
@@ -4996,15 +5003,15 @@ const MUSIQUE_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "val_democratie_criteres",
         "title": "Ardoise — Quatre critères",
-        "prompt": "Écris les quatre critères de la démocratie et explique pourquoi un scrutin seul ne suffit pas.",
+        "prompt": "Écris en 5 points numérotés : 1) le premier critère, et pourquoi un scrutin seul ne suffit pas ; 2) le deuxième critère ; 3) le troisième critère ; 4) le quatrième critère ; 5) l'exemple mesuré de la France, avec indice, année et score.",
         "checklist": [
-          "Souveraineté et scrutin libre, régulier, transparent, alternance",
-          "État de droit et séparation des pouvoirs",
-          "Libertés publiques : expression, presse, conscience, association",
-          "Pluralisme et minorités, contre la tyrannie de la majorité",
-          "Exemple mesuré : France 7,99 sur 10, Democracy Index 2024"
+          "1) Souveraineté et scrutin libre, régulier, transparent, avec alternance ; seul, le scrutin peut légitimer un pouvoir autoritaire",
+          "2) État de droit et séparation des pouvoirs : les gouvernants soumis à la loi",
+          "3) Libertés publiques : expression, presse, conscience, association",
+          "4) Pluralisme et protection des minorités, contre la tyrannie de la majorité",
+          "5) France : 7,99 sur 10 au Democracy Index 2024, démocratie imparfaite"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Quatre critères dans l'ordre, puis le chiffre : indice, année, score, classement."
       }
     ]
   },
@@ -5016,8 +5023,8 @@ const MUSIQUE_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 5",
-        "title": "Trois pouvoirs, un équilibre",
-        "body": "• Exécutif : président au suffrage direct, Premier ministre responsable devant l'Assemblée.\n• Législatif bicaméral : Assemblée nationale et Sénat.\n• Justice, Conseil d'État, Conseil constitutionnel, QPC. Régime semi-présidentiel.",
+        "title": "Ve République : trois pouvoirs, un équilibre",
+        "body": "La Ve République est un régime semi-présidentiel, à parlementarisme rationalisé : un exécutif fort, mais contrôlé.\n\n1. L'exécutif — le président de la République, élu au suffrage direct, chargé notamment de la défense et de la diplomatie ; le Premier ministre, responsable devant l'Assemblée nationale.\n2. Le législatif, bicaméral — l'Assemblée nationale, élue au suffrage direct, qui peut voter une motion de censure ; le Sénat, élu par les grands électeurs ; les textes font la navette entre les deux chambres.\n3. La justice et le contrôle — l'autorité judiciaire, le Conseil d'État, et le Conseil constitutionnel, qui contrôle la constitutionnalité des lois, a priori et par la QPC : les gouvernants sont soumis à la loi.\n4. La souveraineté — exercée par les représentants élus au suffrage universel et, ponctuellement, par référendum.\nTensions du cas français : abstention, article 49.3, place des minorités.\nRepère école : délégués et débat en classe, oui, mais la classe n'est pas souveraine : le maître reste garant du cadre.\n\nÀ retenir : exécutif fort, Parlement bicaméral qui contrôle, justice et Conseil constitutionnel qui veillent.",
         "tip": "Exécutif, législatif, justice et contrôle."
       },
       {
@@ -5130,14 +5137,14 @@ const MUSIQUE_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "val_institutions",
         "title": "Ardoise — Institutions",
-        "prompt": "Écris l'architecture de la Ve République et une tension du cas français.",
+        "prompt": "Écris l'architecture de la Ve République en 4 points numérotés : 1) l'exécutif ; 2) le législatif ; 3) la justice et le contrôle de constitutionnalité ; 4) une tension du cas français, au choix parmi celles du mémo.",
         "checklist": [
-          "Exécutif : président, Premier ministre responsable",
-          "Législatif bicaméral : Assemblée, Sénat, navette, censure",
-          "Justice et contrôle : Conseil constitutionnel, QPC, Conseil d'État",
-          "Tension : abstention, article 49.3, minorités ou justice"
+          "1) Exécutif : président élu au suffrage direct ; Premier ministre responsable devant l'Assemblée nationale",
+          "2) Législatif bicaméral : Assemblée nationale et Sénat, navette des textes, motion de censure possible",
+          "3) Justice et contrôle : Conseil constitutionnel (contrôle a priori et QPC), Conseil d'État, gouvernants soumis à la loi",
+          "4) Une tension nommée et expliquée en une phrase : abstention, article 49.3 ou place des minorités"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Un pouvoir par point, dans l'ordre : exécutif → législatif → justice → tension."
       }
     ]
   },
@@ -5149,8 +5156,8 @@ const MUSIQUE_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 6",
-        "title": "L'indivisibilité n'est pas l'uniformité",
-        "body": "• Indivisible : peuple unique, même loi partout, décentralisation sans fédéralisme.\n• Sociale : solidarité, égalité réelle, services publics, préambule de 1946.\n• Cohésion : redistribution, péréquation, universalisme, école commune.",
+        "title": "Indivisible et sociale : l'unité n'est pas l'uniformité",
+        "body": "« L'indivisibilité n'est pas l'uniformité » : même loi pour tous, mais des actions adaptées aux besoins. C'est la phrase clé à réutiliser.\n\n1. Indivisible — un peuple unique, dont aucune section ne peut s'attribuer la souveraineté ; la même loi sur tout le territoire.\nLa décentralisation existe, mais sans fédéralisme. Tensions : langues régionales, outre-mer, universalisme.\n2. Sociale — la solidarité nationale et l'égalité réelle : services publics, protection face aux risques de la vie.\nRéférence : le préambule de la Constitution de 1946, droits sociaux et solidarité nationale ; formule complète à l'article 1er de 1958.\n3. Quatre piliers de cohésion — la redistribution (ex. impôt progressif) ; la péréquation, soutien aux territoires moins favorisés ; l'universalisme, primauté du citoyen sur les origines ; l'école commune.\n4. La traduction scolaire — des programmes nationaux communs pour tous, et en même temps différenciation et école inclusive : chemins adaptés dans une loi commune, équité en classe.\n\nÀ retenir : unité du peuple et de la loi, justice sociale par la solidarité — et à l'école, programmes communs et différenciation.",
         "tip": "Unité et justice sociale."
       },
       {
@@ -5263,14 +5270,14 @@ const MUSIQUE_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "val_indivisible_sociale",
         "title": "Ardoise — Indivisible et sociale",
-        "prompt": "Écris un paragraphe articulant indivisibilité et République sociale, avec la traduction scolaire.",
+        "prompt": "Écris un paragraphe en 4 points numérotés articulant indivisibilité et République sociale : 1) indivisible ; 2) sociale, avec sa référence ; 3) les piliers de la cohésion ; 4) la traduction à l'école.",
         "checklist": [
-          "Indivisible : peuple unique, même loi, décentralisation sans fédéralisme",
-          "Sociale : solidarité, égalité réelle, préambule de 1946",
-          "Cohésion : redistribution, péréquation, universalisme, école commune",
-          "École : programmes communs, différenciation, inclusion, équité"
+          "1) Indivisible : peuple unique, même loi partout, décentralisation sans fédéralisme",
+          "2) Sociale : solidarité nationale, égalité réelle, services publics ; préambule de 1946",
+          "3) Cohésion : redistribution, péréquation, universalisme, école commune",
+          "4) École : programmes nationaux communs, différenciation, inclusion et équité — l'indivisibilité n'est pas l'uniformité"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Termine par l'école : c'est là que l'unité et l'adaptation se rejoignent."
       }
     ]
   },
@@ -5282,8 +5289,8 @@ const MUSIQUE_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 7",
-        "title": "Les murs parlent, le maître incarne",
-        "body": "• Cinq fonctions : socialiser, former des citoyens, instruire pour émanciper, acteurs économiques, vivre-ensemble.\n• Affichages : devise, drapeau, DDHC, charte, Marseillaise. Journées : 11 novembre, 8 mai, 9 décembre, 16 octobre.\n• Professeur fonctionnaire, compétence P3 : faire partager les valeurs de la République.",
+        "title": "La République à l'École : les murs parlent, le maître incarne",
+        "body": "L'école républicaine transmet des valeurs sans endoctriner : elle forme un citoyen acteur, pas un sujet soumis.\n\n1. Les cinq fonctions de l'école — socialisation politique ; former des citoyens ; instruire pour émanciper, arracher aux déterminismes (le projet de Jules Ferry : le savoir contre l'ignorance et les superstitions) ; former des acteurs économiques ; former des acteurs sociaux du vivre-ensemble.\n2. Les affichages obligatoires, « les murs parlent » — devise et drapeau sur la façade ; DDHC dans le hall ; charte de la laïcité à l'entrée ; paroles de la Marseillaise en classe.\n3. L'architecture et la mémoire — l'école au centre de la cité, espace sanctuarisé, égalité spatiale ; les journées mémorielles : 11 novembre, 8 mai, 9 décembre, 16 octobre.\n4. Le professeur fonctionnaire — au service de l'intérêt général et de la Nation, en droit public : neutralité, réserve, exemplarité.\nSa compétence P3 : faire partager les valeurs de la République, maîtriser les institutions, faire vivre la laïcité, prévenir discriminations, sexisme et harcèlement.\n\nÀ retenir : cinq fonctions, des murs qui parlent, des journées de mémoire, un professeur fonctionnaire porteur de la compétence P3.",
         "tip": "Transmettre sans endoctriner."
       },
       {
@@ -5396,14 +5403,14 @@ const MUSIQUE_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "val_ecole",
         "title": "Ardoise — République à l'École",
-        "prompt": "Écris un paragraphe : fonctions de l'école, incarnation dans les murs, posture du professeur.",
+        "prompt": "Écris en 4 points numérotés : 1) les fonctions de l'école ; 2) l'incarnation de la République dans les murs ; 3) les journées mémorielles ; 4) la posture du professeur fonctionnaire et sa compétence P3.",
         "checklist": [
-          "Cinq fonctions, dont instruire pour émanciper et former des citoyens",
-          "Affichages obligatoires : devise, drapeau, DDHC, charte, Marseillaise",
-          "Journées mémorielles : 11 novembre, 8 mai, 9 décembre, 16 octobre",
-          "Fonctionnaire : neutralité, réserve, exemplarité, compétence P3"
+          "1) Cinq fonctions, dont instruire pour émanciper et former des citoyens (socialiser, acteurs économiques, vivre-ensemble)",
+          "2) Affichages obligatoires : devise et drapeau sur la façade, DDHC, charte de la laïcité, Marseillaise",
+          "3) Journées mémorielles : 11 novembre, 8 mai, 9 décembre, 16 octobre",
+          "4) Professeur fonctionnaire : intérêt général, neutralité, réserve, exemplarité ; compétence P3, faire partager les valeurs de la République"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Du plus général au plus concret : fonctions → murs → journées → professeur."
       }
     ]
   },
@@ -5415,8 +5422,8 @@ const MUSIQUE_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 8",
-        "title": "L'enfant sujet de droits",
-        "body": "• CIDE adoptée par l'ONU en 1989, 196 États, journée des droits de l'enfant le 20 novembre.\n• Professeur : EMC, séance annuelle contre la maltraitance, vigilance, information préoccupante, inclusion.\n• Novembre 2026 : 12 fiches familles après PISA 2026, langage commun école-maison.",
+        "title": "Droits de l'enfant et alliance éducative (actualité 2026)",
+        "body": "Point d'actualité du 23 novembre 2026, à dater dans une copie : l'enfant est un sujet de droits, et l'école renforce son alliance avec les familles.\n\n1. La CIDE — Convention internationale des droits de l'enfant, adoptée par l'ONU en 1989, ratifiée par 196 États : le traité le plus ratifié.\nJournée internationale des droits de l'enfant : le 20 novembre. Droits visés : protection, éducation, santé, expression.\n2. Les obligations du professeur — intégrer les droits de l'enfant en EMC ; séance annuelle obligatoire de prévention contre la maltraitance ; vigilance : recueillir la parole de l'enfant et transmettre une information préoccupante ; inclusion de tous les élèves.\n3. Le constat PISA 2026 — recul des parents qui demandent chaque semaine à leur enfant ce qu'il apprend : un décrochage familial qui creuse les inégalités, car le suivi à la maison devient fragile.\n4. La réponse, novembre 2026 — 12 fiches pour les familles, « Ce que votre enfant va apprendre à l'École », de la petite section à la troisième : un langage commun entre l'enseignant et la maison, pour la coéducation.\n\nÀ retenir : CIDE 1989 et enfant sujet de droits ; en novembre 2026, 12 fiches familles après le constat PISA 2026.",
         "tip": "Actualité datée : novembre 2026."
       },
       {
@@ -5529,14 +5536,14 @@ const MUSIQUE_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "val_actualite",
         "title": "Ardoise — Actualité argumentée",
-        "prompt": "Écris un paragraphe daté sur les droits de l'enfant et l'alliance éducative, comme en copie.",
+        "prompt": "Écris un paragraphe daté, comme en copie, en 4 points numérotés : 1) la date du point d'actualité ; 2) la CIDE et les droits de l'enfant ; 3) les obligations du professeur ; 4) le constat PISA 2026 et la réponse des 12 fiches familles.",
         "checklist": [
-          "Point d'actualité du 23 novembre 2026, à dater",
-          "CIDE 1989, 196 États, 20 novembre, enfant sujet de droits",
-          "Obligations : EMC, séance maltraitance, vigilance, inclusion",
-          "PISA 2026, 12 fiches familles, langage commun école-maison"
+          "1) Point d'actualité du 23 novembre 2026, daté explicitement",
+          "2) CIDE adoptée par l'ONU en 1989, 196 États, journée du 20 novembre, enfant sujet de droits",
+          "3) Obligations : droits en EMC, séance annuelle contre la maltraitance, vigilance et information préoccupante, inclusion",
+          "4) PISA 2026 : décrochage du suivi familial ; 12 fiches familles de novembre 2026, langage commun école-maison"
         ],
-        "tip": "Page blanche : écris d'abord sur ton ardoise, vérifie ensuite."
+        "tip": "Date d'abord, puis droits → obligations → constat PISA → fiches familles."
       }
     ]
   }
@@ -8193,7 +8200,7 @@ function StepPlayer({ step, totalSteps, onClose, onComplete, onRecordResult, onC
                   )}
                 </div>
 
-                <p className="text-base sm:text-lg font-medium text-[#1C1917] leading-relaxed">{card.prompt}</p>
+                <p className="text-base sm:text-lg font-medium text-[#1C1917] leading-relaxed whitespace-pre-line">{card.prompt}</p>
 
                 {!ardoiseRevealed ? (
                   <button
