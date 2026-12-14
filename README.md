@@ -1,6 +1,6 @@
-# RépubliqueMaître
+# Républimètre
 
-**[Ouvrir RépubliqueMaître](https://valouche-22.github.io/Republique-Master/)**
+**[Ouvrir Républimètre](https://valouche-22.github.io/Republique-Master/)**
 
 Plateforme de révision du Bloc 3, sur le même modèle que les autres Maîtres.
 
