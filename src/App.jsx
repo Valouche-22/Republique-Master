@@ -6814,7 +6814,7 @@ async function callGeminiWithBackoff(systemInstruction, messages, apiKey) {
   if (!cleanKey) {
     throw new Error('NO_API_KEY');
   }
-  const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${encodeURIComponent(cleanKey)}`;
+  const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent?key=${encodeURIComponent(cleanKey)}`;
 
   const contents = messages.map((m) => ({
     role: m.role === 'assistant' ? 'model' : 'user',
@@ -6823,6 +6823,7 @@ async function callGeminiWithBackoff(systemInstruction, messages, apiKey) {
 
   const payload = {
     contents,
+    generationConfig: { maxOutputTokens: 2048, temperature: 0.7 },
     systemInstruction: {
       parts: [{ text: systemInstruction + " N'utilise jamais de notation LaTeX (pas de $...$, pas de \\rightarrow) : écris les flèches et symboles directement en Unicode (→, ←, ↔, ×, ≤, ≥)." }]
     }
@@ -6831,12 +6832,21 @@ async function callGeminiWithBackoff(systemInstruction, messages, apiKey) {
   const delays = [1000, 2000, 4000];
   for (let attempt = 0; attempt <= delays.length; attempt++) {
     try {
-      const response = await fetch(apiUrl, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload)
-      });
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 45000);
+      let response;
+      try {
+        response = await fetch(apiUrl, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+          signal: controller.signal
+        });
+      } finally { clearTimeout(timer); }
       if (!response.ok) {
+        if ([400, 401, 403, 429].includes(response.status)) {
+          throw new Error(response.status === 429 ? 'Quota Gemini atteint pour le moment, réessaie dans quelques minutes.' : 'Clé API refusée par Gemini, vérifie ta clé.');
+        }
         if (attempt < delays.length) {
           await new Promise((r) => setTimeout(r, delays[attempt]));
           continue;
@@ -6844,10 +6854,11 @@ async function callGeminiWithBackoff(systemInstruction, messages, apiKey) {
         throw new Error(`HTTP ${response.status}`);
       }
       const data = await response.json();
-      const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+      const text = (data?.candidates?.[0]?.content?.parts || []).filter((part) => part.text && !part.thought).map((part) => part.text).join('\n').trim();
       if (text) return text;
       throw new Error('Réponse vide');
     } catch (err) {
+      if (/Quota Gemini|Clé API refusée/.test(err.message || '')) throw err;
       if (attempt < delays.length) {
         await new Promise((r) => setTimeout(r, delays[attempt]));
       } else {
@@ -6988,7 +6999,7 @@ CONTRAINTES ABSOLUES DE FIABILITÉ :
    - "sentence", "target": "", "prompt", "axes" (2 ou 3 axes binaires d'analyse)
    - "hint", "expRight", "expWrong", "testTip"`;
 
-  const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${encodeURIComponent(cleanKey)}`;
+  const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent?key=${encodeURIComponent(cleanKey)}`;
   const payload = {
     contents: [{ role: 'user', parts: [{ text: 'Génère maintenant le tableau JSON de 20 questions inédites.' }] }],
     systemInstruction: { parts: [{ text: systemInstruction + " N'utilise jamais de notation LaTeX (pas de $...$, pas de \\rightarrow) : écris les flèches et symboles directement en Unicode (→, ←, ↔, ×, ≤, ≥)." }] },
