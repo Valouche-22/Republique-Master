@@ -9690,6 +9690,7 @@ function ApiKeyP2PModal({ apiKey, onSaveKey, onClose }) {
   const [sentCount, setSentCount] = useState(0);
   const hostPeerRef = useRef(null);
   const hostEsRef = useRef(null);
+  const hostPollRef = useRef(null);
   const hostRelayRef = useRef(null); // { topic, cryptoKey, senderId }
   const seenReqIdsRef = useRef(new Set());
 
@@ -9723,6 +9724,7 @@ function ApiKeyP2PModal({ apiKey, onSaveKey, onClose }) {
       }
       hostEsRef.current = null;
     }
+    if (hostPollRef.current) { clearInterval(hostPollRef.current); hostPollRef.current = null; }
     hostRelayRef.current = null;
     seenReqIdsRef.current.clear();
     setPendingReq(null);
@@ -9821,6 +9823,27 @@ function ApiKeyP2PModal({ apiKey, onSaveKey, onClose }) {
           // ignore
         }
       });
+
+      // Filet de sécurité : interrogation régulière du relais si le flux temps réel ne livre pas la demande
+      const pollRelay = async () => {
+        try {
+          const res = await fetch(`https://ntfy.sh/${topic}/json?poll=1&since=10m`);
+          if (!res.ok) return;
+          const txt = await res.text();
+          for (const line of txt.split('\n')) {
+            if (!line.trim()) continue;
+            try {
+              const parsed = JSON.parse(line);
+              if (!parsed?.message) continue;
+              const payload = await decryptRelayMessage(cryptoKey, parsed.message);
+              if (!payload || payload.senderId === senderId) continue;
+              if (payload.type === 'REQUEST_KEY') handleIncomingRequest(payload.reqId, payload.deviceName, null);
+            } catch {}
+          }
+        } catch {}
+      };
+      hostPollRef.current = setInterval(pollRelay, 3000);
+      pollRelay();
 
       // Dès que le canal HTTPS est prêt, on affiche immédiatement le code (pas besoin d'attendre WebRTC)
       setShareCode(code);
