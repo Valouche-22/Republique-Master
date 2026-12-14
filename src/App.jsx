@@ -73,28 +73,28 @@ import {
 // essentiels pour l'évaluation du 15 décembre 2026 (Hida /10, AP /15, Musique /15).
 // Contenu fidèle aux cours ISFEC Bretagne et aux Digipads d'arts plastiques.
 // ============================================================================
-// RépubliqueMaître — Données Bloc 3 (différenciation, laïcité, valeurs)
-// Mêmes schémas que GrammaMaître/LexiMaître/RépubliqueMaître. Parcours longs,
+// Républimètre — Données Bloc 3 (différenciation, laïcité, valeurs)
+// Mêmes schémas que GrammaMaître/LexiMaître/Républimètre. Parcours longs,
 // cartes courtes, pour l'évaluation du mardi 15 décembre 2026.
 // Contenu fidèle aux cours ISFEC Bretagne : différenciation (tout le semestre),
 // laïcité, symboles, démocratie, indivisible et sociale, République à l'École,
 // point d'actualité du 23 novembre 2026. Pas d'histoire de l'éducation.
 // ============================================================================
-// RépubliqueMaître — Données Bloc 3 (différenciation, laïcité, valeurs)
+// Républimètre — Données Bloc 3 (différenciation, laïcité, valeurs)
 // Mêmes schémas que GrammaMaître/LexiMaître/ArtsMaître. Parcours longs,
 // cartes courtes, pour l'évaluation du mardi 15 décembre 2026.
 // Contenu fidèle aux cours ISFEC Bretagne : différenciation (tout le semestre),
 // laïcité, symboles, démocratie, indivisible et sociale, République à l'École,
 // point d'actualité du 23 novembre 2026. Pas d'histoire de l'éducation.
 // ============================================================================
-// RépubliqueMaître — Données Bloc 3 (différenciation, laïcité, valeurs)
+// Républimètre — Données Bloc 3 (différenciation, laïcité, valeurs)
 // Mêmes schémas que GrammaMaître/LexiMaître/ArtsMaître. Parcours longs,
 // cartes courtes, pour l'évaluation du mardi 15 décembre 2026.
 // Contenu fidèle aux cours ISFEC Bretagne : différenciation (tout le semestre),
 // laïcité, symboles, démocratie, indivisible et sociale, République à l'École,
 // point d'actualité du 23 novembre 2026. Pas d'histoire de l'éducation.
 // ============================================================================
-// RépubliqueMaître — Données Bloc 3 (différenciation, laïcité, valeurs)
+// Républimètre — Données Bloc 3 (différenciation, laïcité, valeurs)
 // Mêmes schémas que GrammaMaître/LexiMaître/ArtsMaître. Parcours longs,
 // cartes courtes, pour l'évaluation du mardi 15 décembre 2026.
 // Contenu fidèle aux cours ISFEC Bretagne : différenciation (tout le semestre),
@@ -7506,7 +7506,7 @@ export default function App() {
                 onClick={() => setTab('parcours')}
                 className="font-bold text-base sm:text-lg tracking-tight text-[#1C1917] shrink-0"
               >
-                RépubliqueMaître
+                Républimètre
               </button>
 
               <nav className="hidden sm:flex items-center gap-1">
@@ -9335,6 +9335,12 @@ function ChatQcmCard({ qcm, onAnswered, onFollowUp }) {
 }
 
 
+// Républimètre condensé : on retire classement et repérage de mot à chaque étape,
+// la moins utile, pour aller un peu plus vite sans perdre l'essentiel.
+[STEPS_DATA, PHRASES_STEPS_DATA, MUSIQUE_STEPS_DATA].forEach((steps) => {
+  steps.forEach((step) => { step.cards = step.cards.filter((c) => c.type !== 'axes' && c.type !== 'clickword'); });
+});
+
 function UpdateDot() {
   const [updating, setUpdating] = useState(false);
   useEffect(() => {
@@ -9413,7 +9419,7 @@ function FloatingAssistant({ topic, liveContext, progress, onRecordResult, apiKe
       ? `Exercice affiché : "${liveContext.exercise.sentence}" | Cible : "${liveContext.exercise.target}" | Consigne : "${liveContext.exercise.prompt}" | Choix : ${(liveContext.exercise.options || []).join(', ')} | Réponse élève : ${liveContext.exercise.userChoice || 'pas encore répondu'} | Bonne réponse : ${liveContext.exercise.correctAnswer}`
       : 'Aucun exercice affiché à l\'écran.';
 
-    return `Tu es un tuteur calme, expert des valeurs de la République, de la laïcité et de la différenciation,, précis, concis et bienveillant intégré dans la plateforme "RépubliqueMaître".
+    return `Tu es un tuteur calme, expert des valeurs de la République, de la laïcité et de la différenciation,, précis, concis et bienveillant intégré dans la plateforme "Républimètre".
 Tu aides un étudiant de L1 Licence professorat des écoles (ISFEC Bretagne) à réviser pour son évaluation d'Arts du 15 décembre 2026 (arts plastiques /15, histoire des arts /10 en QCM, éducation musicale /15), première évaluation d'arts de l'année, programme du semestre entier.
 
 RÉFÉRENTIEL EXACT DES COURS :
