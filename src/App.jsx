@@ -9340,8 +9340,8 @@ function FloatingAssistant({ topic, liveContext, progress, onRecordResult, apiKe
   const [messages, setMessages] = useState([
     {
       role: 'assistant',
-      rawText: 'Bonjour ! Je suis là si tu bloques sur un exercice d\'arts (arts plastiques, histoire des arts ou musique), si tu veux comprendre un piège ou t\'entraîner sur un point précis.',
-      segments: [{ type: 'text', content: 'Bonjour ! Je suis là si tu bloques sur un exercice d\'arts (arts plastiques, histoire des arts ou musique), si tu veux comprendre un piège ou t\'entraîner sur un point précis.' }]
+      rawText: 'Bonjour ! Je suis là si tu bloques sur un point de différenciation, de laïcité ou de valeurs de la République, si tu veux comprendre un piège ou t\'entraîner sur un point précis.',
+      segments: [{ type: 'text', content: 'Bonjour ! Je suis là si tu bloques sur un point de différenciation, de laïcité ou de valeurs de la République, si tu veux comprendre un piège ou t\'entraîner sur un point précis.' }]
     }
   ]);
   const scrollRef = useRef(null);
@@ -9464,7 +9464,7 @@ EXPLICATION: Explication claire et rigoureuse + test infaillible pour retenir
       <div className="px-4 py-3.5 sm:py-3 border-b border-[#E7E5E0] flex items-center justify-between bg-[#FAF9F6]">
         <div className="flex items-center gap-2">
           <Sparkles className="w-4 h-4 sm:w-3.5 sm:h-3.5 text-indigo-600 sm:text-stone-400" />
-          <span className="text-sm sm:text-xs font-semibold text-[#1C1917]">Assistant arts</span>
+          <span className="text-sm sm:text-xs font-semibold text-[#1C1917]">Assistant République</span>
         </div>
         <div className="flex items-center gap-1">
           <button
